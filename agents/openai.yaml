@@ -1,0 +1,3 @@
+interface:
+  display_name: "network-engineer"
+  short_description: "Write and verify network configs using eight vendors' manuals"
